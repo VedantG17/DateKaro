@@ -1,0 +1,20 @@
+{
+  "name": "datekaro",
+  "version": "1.0.0",
+  "description": "dating app ",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev":"nodemon src/app.js",
+    "start":"node src/app.js"
+  },
+  "keywords": [
+    "nodejs",
+    "backend"
+  ],
+  "author": "Vedant Gusain",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
